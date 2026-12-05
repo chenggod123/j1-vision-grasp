@@ -1,0 +1,8 @@
+{
+  "matrix_file": "outputs/20261029_202021_418665/pixel_to_robot_xy.json",
+  "matrix_sha256": "246ac5ff55395b3977f577c4d8c9b3bf4715c33ec691cc751658d7209b9f8324",
+  "report_file": "outputs/20261029_202021_418665/数据检查报告.md",
+  "visualization_file": "outputs/20261029_202021_418665/robot_coordinate_verification.png",
+  "corner_predictions_file": "outputs/20261029_202021_418665/robot_corner_predictions.csv",
+  "robot_commands_sent": false
+}

@@ -1,0 +1,161 @@
+{
+  "pixel_to_robot_xy_homography": [
+    [
+      0.48188314987864983,
+      0.010399776178422344,
+      -124.01589157646482
+    ],
+    [
+      0.009043244922898704,
+      -0.4588515808490007,
+      206.53031438845633
+    ],
+    [
+      0.00011373036801774622,
+      2.4641857868904952e-05,
+      1.0
+    ]
+  ],
+  "pixel_convention": "u right, v down, origin at original image upper-left",
+  "robot_xy_to_pixel_homography": [
+    [
+      2.0178842790574594,
+      0.05852505029380334,
+      238.16252092866338
+    ],
+    [
+      -0.06282997909188473,
+      -2.1572693558203166,
+      437.74960240334195
+    ],
+    [
+      -0.00022794647425974088,
+      4.650304934289702e-05,
+      0.962126725362156
+    ]
+  ],
+  "matrix_direction": "raw_pixel_uv_to_robot_base_XY_mm",
+  "robot_unit": "mm",
+  "image_size_px": [
+    1280,
+    720
+  ],
+  "source_sha256": {
+    "data/CameraCalibration/chessboard_20261029_161554.npz": "450eab3f22c8073d0d51e64d23becc2fd4618f9c1a26c00b9bd69109c5ab6417",
+    "data/CameraCalibration/chessboard_raw_20261029_161554.png": "d1591ef13f6eecef7016107b83a067c9b50d07b3309d3e5903306d8c0588d162",
+    "data/CameraCalibration/chessboard_20261029_161554.png": "b86f5e158da11aa7761fd99e69290abe2dae816c984b001bc7d80acd3dd4a384"
+  },
+  "direction_confirmation": {
+    "confirmed_by_user": true,
+    "columns_0_to_6_robot_x_sign": 1,
+    "rows_0_to_63_robot_y_sign": -1,
+    "evidence": "用户在本轮明确确认：棋盘格图案中心为底座(160,0)mm，每格15mm，A方向(角点0→6，图像向右)对应机械臂+X，B方向(角点0→63，图像向下)对应机械臂-Y。",
+    "physical_direction_independently_measured": false
+  },
+  "fit_method": "OpenCV findHomography(method=0); all 70 saved corners; no detection",
+  "fit_residual_mm": {
+    "count": 70,
+    "rms": 0.3802622722699598,
+    "mean": 0.337295761395973,
+    "max": 1.026778633430857
+  },
+  "matrix_direction_checks": {
+    "matrix_maps": "raw_pixel_uv_to_robot_base_XY_mm",
+    "robot_axes_not_swapped": true,
+    "all_column_steps_follow_confirmed_X_sign": true,
+    "all_row_steps_follow_confirmed_Y_sign": true,
+    "A_0_to_6_predicted_delta_mm": [
+      89.89150363254183,
+      -0.2685481557916489
+    ],
+    "B_0_to_63_predicted_delta_mm": [
+      -0.13355673442021043,
+      -135.27849741266476
+    ],
+    "pattern_center_pixel_uv_from_model": [
+      606.0830764470195,
+      462.047600882429
+    ],
+    "pattern_center_predicted_robot_xy_mm": [
+      160.0,
+      0.0
+    ],
+    "center_is_model_derived_not_independent_measurement": true,
+    "maximum_pixel_robot_pixel_roundtrip_error_px": 2.2737367544323206e-13,
+    "note": "根据用户确认约定，未发现文件/数学层面的冲突；无独立实物轴向测量证据。"
+  },
+  "calibration_pixel_convex_hull": [
+    [
+      713.7107543945312,
+      303.82403564453125
+    ],
+    [
+      713.514404296875,
+      338.599609375
+    ],
+    [
+      713.107666015625,
+      410.50738525390625
+    ],
+    [
+      712.4657592773438,
+      518.1671142578125
+    ],
+    [
+      710.5243530273438,
+      625.5638427734375
+    ],
+    [
+      674.606689453125,
+      624.6378784179688
+    ],
+    [
+      603.7943725585938,
+      622.16259765625
+    ],
+    [
+      533.227294921875,
+      619.395263671875
+    ],
+    [
+      499.59674072265625,
+      617.4821166992188
+    ],
+    [
+      500.41314697265625,
+      548.1224975585938
+    ],
+    [
+      503.5557556152344,
+      338.1867370605469
+    ],
+    [
+      504.9840087890625,
+      302.5879821777344
+    ]
+  ],
+  "distortion_correction_applied": false,
+  "independent_physical_direction_verified": false,
+  "verified_prior_inspection": {
+    "detected": true,
+    "method": "findChessboardCorners + cornerSubPix",
+    "best_order_alignment": {
+      "flip_rows": false,
+      "flip_columns": false,
+      "count": 70,
+      "rms": 0.0011433769293614229,
+      "mean": 0.00013665968172256826,
+      "max": 0.009566177720579778
+    },
+    "unit": "pixel",
+    "correspondence_check_passed": true,
+    "correspondence_limit_px": 3.0,
+    "note": "复用第一步记录，仅验证原始文件 SHA-256 与字段；本次未重新检测或更新角点。",
+    "performed_this_run": false,
+    "evidence_source": "previous_inspection_with_matching_sha256",
+    "previous_inspection_report": "outputs/20261029_200548_408358/inspection.json",
+    "previous_inspection_report_sha256": "6f75b7897d0795a4b55cc7729cf2932a1046ef7a951e9b6539b96e768693287c"
+  },
+  "independent_positioning_error_mm": null,
+  "validity": "同一固定相机、原始1280x720像素、相同标定平面；棋盘外属于外推且未经独立验证。"
+}

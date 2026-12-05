@@ -1,0 +1,41 @@
+# Python environments and caches
+**/.venv*/
+**/.analysis_env/
+**/__pycache__/
+*.py[cod]
+*.pyd
+
+# Local IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Runtime outputs, captures, and hardware logs
+outputs/*
+!outputs/20261029_202021_418665/
+!outputs/20261029_202021_418665/**
+!outputs/20261029_200548_408358/
+outputs/20261029_200548_408358/*
+!outputs/20261029_200548_408358/inspection.json
+realtime_runs/
+grasp_runs/
+auto_pick_runs/
+J1_循环运行记录/
+J1_实机分段记录/
+vision_audit_*/
+j1_studio/runtime/
+*.log
+*.tmp
+data/
+
+# Local backups and packaged copies
+backup_*/
+*.bak
+*.bak_*
+*.bak-*
+*.before_*.bak
+j1_loop_fixed_target_*.py
+j1_studio/studio_*.py
+j1_studio/plan_export_*.py
+J1_%E8%A7%86%E8%A7%89%E6%8A%93%E5%8F%96%E5%BE%AA%E7%8E%AF_V1_2_%E9%A1%BA%E6%97%B6%E9%92%88_%E7%A8%8B%E5%BA%8F%E5%8C%85/

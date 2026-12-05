@@ -1,0 +1,15 @@
+* text=auto
+
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+*.stl binary
+*.npz binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+
+# These files are content-addressed by SHA-256 at runtime/provenance time.
+/outputs/20261029_200548_408358/inspection.json -text
+/outputs/20261029_202021_418665/pixel_to_robot_xy.json -text

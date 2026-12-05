@@ -1,0 +1,80 @@
+{
+  "created_at": "2026-10-29T20:27:58.395702+08:00",
+  "source_file": "external/red_cube_pick.py",
+  "source_file_sha256": "4ff739c03d20aa868b912fc9a06cc46ead5dbe78aff46e8da87f5bc3f460315c",
+  "source_function": "detect_red",
+  "source_function_lines": [
+    66,
+    82
+  ],
+  "function_source_sha256": "eee50cdc738208d273bed1e580a9c8c746b06729f896dffd85757145575c72c9",
+  "function_source_hash_includes_trailing_newline": true,
+  "function_ast_sha256": "e6d08adf3fe07bfa805bc800f3a9d425a84660d3100a0fd9c94b5be9e38f2b9c",
+  "copied_module": "red_cube_detector.py",
+  "copied_module_sha256": "52fa6562e6bf9ca9095ac47088824c62048450ecabd25dd8f3845d20dd064b87",
+  "reuse_method": "Exact source-text copy of only detect_red; module imports cv2 and numpy only. Original module is not imported or executed.",
+  "interface": {
+    "input": "BGR uint8 image, original pixel coordinates; no resize, crop, or undistortion inside detector",
+    "found": {
+      "x": "integer image centroid u, positive right",
+      "y": "integer image centroid v, positive down",
+      "box": "(x, y, width, height) in original pixels",
+      "area": "contour area in pixels squared"
+    },
+    "not_found": null,
+    "stateful": false,
+    "target_selection": "largest contour area among accepted red candidates",
+    "previous_frame_coordinates_reused": false
+  },
+  "thresholds_unchanged": {
+    "hsv_ranges": [
+      [
+        [
+          0,
+          90,
+          55
+        ],
+        [
+          12,
+          255,
+          255
+        ]
+      ],
+      [
+        [
+          168,
+          90,
+          55
+        ],
+        [
+          179,
+          255,
+          255
+        ]
+      ]
+    ],
+    "opening_kernel_px": [
+      3,
+      3
+    ],
+    "minimum_contour_area_px2": 140,
+    "minimum_width_height_px": [
+      10,
+      10
+    ],
+    "width_height_ratio_range": [
+      0.55,
+      2.2
+    ]
+  },
+  "source_module_contains_robot_code": true,
+  "robot_code_copied_or_imported": false,
+  "robot_commands_sent": false,
+  "camera_open_function_reused": false,
+  "camera_index_evidence": {
+    "calibration_capture_source": "external/detect_chessboard_15mm.py",
+    "capture_configuration": "MJPG 1280x720; open_camera scans indices 0,1,2,3 and accepts first readable device",
+    "fixed_calibration_camera_index_recorded": false,
+    "npz_has_camera_index": false
+  }
+}

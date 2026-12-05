@@ -1,0 +1,143 @@
+{
+  "status": "inspection_complete_direction_confirmation_required",
+  "created_at": "2026-10-29T20:05:48.408358+08:00",
+  "source_npz": "data/CameraCalibration/chessboard_20261029_161554.npz",
+  "source_raw_image": "data/CameraCalibration/chessboard_raw_20261029_161554.png",
+  "source_preview_image": "data/CameraCalibration/chessboard_20261029_161554.png",
+  "input_sha256_before_processing": {
+    "data/CameraCalibration/chessboard_20261029_161554.npz": "450eab3f22c8073d0d51e64d23becc2fd4618f9c1a26c00b9bd69109c5ab6417",
+    "data/CameraCalibration/chessboard_raw_20261029_161554.png": "d1591ef13f6eecef7016107b83a067c9b50d07b3309d3e5903306d8c0588d162",
+    "data/CameraCalibration/chessboard_20261029_161554.png": "b86f5e158da11aa7761fd99e69290abe2dae816c984b001bc7d80acd3dd4a384"
+  },
+  "npz_fields": {
+    "corners": {
+      "shape": [
+        70,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "pattern": {
+      "shape": [
+        2
+      ],
+      "dtype": "int64"
+    },
+    "square_mm": {
+      "shape": [],
+      "dtype": "float64"
+    },
+    "image_width": {
+      "shape": [],
+      "dtype": "int64"
+    },
+    "image_height": {
+      "shape": [],
+      "dtype": "int64"
+    }
+  },
+  "image_size_px": [
+    1280,
+    720
+  ],
+  "inner_corners_columns_rows": [
+    7,
+    10
+  ],
+  "corner_count": 70,
+  "checks": {
+    "finite_unique_in_bounds": true,
+    "grid_order_consistent": true,
+    "metadata_matches_user_specification": true,
+    "raw_image_redetection": {
+      "detected": true,
+      "method": "findChessboardCorners + cornerSubPix",
+      "best_order_alignment": {
+        "flip_rows": false,
+        "flip_columns": false,
+        "count": 70,
+        "rms": 0.0011433769293614229,
+        "mean": 0.00013665968172256826,
+        "max": 0.009566177720579778
+      },
+      "unit": "pixel",
+      "correspondence_check_passed": true,
+      "correspondence_limit_px": 3.0,
+      "note": "消除棋盘对称翻转后比较；这是两次角点估计的差异，不是真实定位误差。"
+    }
+  },
+  "nominal_geometry": {
+    "square_size_mm": 15.0,
+    "pattern_extent_mm": [
+      120.0,
+      165.0
+    ],
+    "inner_corner_span_mm": [
+      90.0,
+      135.0
+    ],
+    "pattern_center_robot_mm": [
+      160.0,
+      0.0
+    ],
+    "physical_dimensions_independently_measured": false
+  },
+  "grid_spacing_px": {
+    "columns_min_median_max": [
+      33.49400005921968,
+      34.919037591620686,
+      36.9408996304159
+    ],
+    "rows_min_median_max": [
+      32.118054530850564,
+      35.39672786274436,
+      37.41350211373063
+    ]
+  },
+  "corner_reference_pixels": {
+    "0": [
+      504.9840087890625,
+      302.5879821777344
+    ],
+    "6": [
+      713.7107543945312,
+      303.82403564453125
+    ],
+    "63": [
+      499.59674072265625,
+      617.4821166992188
+    ],
+    "69": [
+      710.5243530273438,
+      625.5638427734375
+    ]
+  },
+  "local_fit_residual_mm_not_positioning_accuracy": {
+    "count": 70,
+    "rms": 0.3802622720920662,
+    "mean": 0.3372955765483478,
+    "max": 1.0267822792611514
+  },
+  "inverse_fit_residual_px_not_positioning_accuracy": {
+    "count": 70,
+    "rms": 0.890469374119514,
+    "mean": 0.7899947756270312,
+    "max": 2.402712427437411
+  },
+  "direction_confirmation": {
+    "confirmed_by_user": false,
+    "columns_0_to_6_robot_x_sign": null,
+    "rows_0_to_63_robot_y_sign": null,
+    "evidence": null
+  },
+  "independent_robot_positioning_error_mm": null,
+  "accuracy_requirement_passed": null,
+  "camera_distortion": "没有相机内参/畸变参数，本阶段处理原始像素；单张平面单应性不能独立识别镜头畸变。",
+  "robot_commands_sent": false,
+  "input_sha256_after_processing": {
+    "data/CameraCalibration/chessboard_20261029_161554.npz": "450eab3f22c8073d0d51e64d23becc2fd4618f9c1a26c00b9bd69109c5ab6417",
+    "data/CameraCalibration/chessboard_raw_20261029_161554.png": "d1591ef13f6eecef7016107b83a067c9b50d07b3309d3e5903306d8c0588d162",
+    "data/CameraCalibration/chessboard_20261029_161554.png": "b86f5e158da11aa7761fd99e69290abe2dae816c984b001bc7d80acd3dd4a384"
+  },
+  "input_files_unchanged": true
+}

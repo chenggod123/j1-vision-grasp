@@ -1,0 +1,40 @@
+{
+  "status": "software_checks_passed_physical_accuracy_unverified",
+  "chessboard_detection_calls": 0,
+  "all_70_runtime_predictions_match_csv": true,
+  "known_theoretical_corner_positions_checked": {
+    "0": [
+      115,
+      67.5
+    ],
+    "6": [
+      205,
+      67.5
+    ],
+    "31": [
+      160,
+      7.5
+    ],
+    "38": [
+      160,
+      -7.5
+    ],
+    "63": [
+      115,
+      -67.5
+    ],
+    "69": [
+      205,
+      -67.5
+    ]
+  },
+  "all_column_steps_positive_X": true,
+  "all_row_steps_negative_Y": true,
+  "numpy_api_vs_opencv_transform_max_abs_difference_mm": 5.684341886080802e-14,
+  "pixel_robot_pixel_max_roundtrip_error_px": 2.2737367544323206e-13,
+  "invalid_pixel_inputs_rejected": 4,
+  "inverse_matrix_direction_label_rejected": true,
+  "input_files_unchanged": true,
+  "independent_positioning_error_mm": null,
+  "robot_commands_sent": false
+}

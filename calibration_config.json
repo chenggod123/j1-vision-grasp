@@ -1,0 +1,18 @@
+{
+  "source_directory": "data/CameraCalibration",
+  "preferred_npz": "chessboard_20261029_161554.npz",
+  "expected_image_size_px": [1280, 720],
+  "inner_corners_columns_rows": [7, 10],
+  "squares_columns_rows": [8, 11],
+  "square_size_mm": 15.0,
+  "board_pattern_center_robot_mm": [160.0, 0.0],
+  "board_columns_parallel_to_robot_axis": "X",
+  "verified_inspection_report": "outputs/20261029_200548_408358/inspection.json",
+  "direction_confirmation": {
+    "confirmed_by_user": true,
+    "columns_0_to_6_robot_x_sign": 1,
+    "rows_0_to_63_robot_y_sign": -1,
+    "evidence": "用户在本轮明确确认：棋盘格图案中心为底座(160,0)mm，每格15mm，A方向(角点0→6，图像向右)对应机械臂+X，B方向(角点0→63，图像向下)对应机械臂-Y。",
+    "physical_direction_independently_measured": false
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "model": "Jibot1 STEP SolidWorks assembly",
+  "units": "millimeters",
+  "scale_m_per_unit": 0.001,
+  "components": [
+    {
+      "index": 1,
+      "name": "°˽Ȕǌ¨1",
+      "solids": 1,
+      "bounds_mm": [
+        66.0,
+        -110.433,
+        5.294,
+        68.0,
+        0.433,
+        116.16
+      ],
+      "mesh_path": "meshes/part_01.stl",
+      "bytes": 83284
+    },
+    {
+      "index": 2,
+      "name": "°˽Ȕǌ¨2",
+      "solids": 1,
+      "bounds_mm": [
+        68.0,
+        -110.433,
+        5.294,
+        70.0,
+        0.433,
+        116.16
+      ],
+      "mesh_path": "meshes/part_02.stl",
+      "bytes": 54084
+    },
+    {
+      "index": 3,
+      "name": "°˽Ȕǌ¨3",
+      "solids": 1,
+      "bounds_mm": [
+        68.0,
+        -95.0,
+        20.727,
+        70.0,
+        -15.0,
+        100.727
+      ],
+      "mesh_path": "meshes/part_03.stl",
+      "bytes": 85684
+    },
+    {
+      "index": 4,
+      "name": "大轴承",
+      "solids": 1,
+      "bounds_mm": [
+        69.29,
+        -102.5,
+        13.227,
+        80.71,
+        -7.5,
+        108.227
+      ],
+      "mesh_path": "meshes/part_04.stl",
+      "bytes": 201684
+    },
+    {
+      "index": 5,
+      "name": "°˽Ȕǌ¨3",
+      "solids": 1,
+      "bounds_mm": [
+        79.888,
+        -95.112,
+        20.727,
+        82.112,
+        -14.888,
+        100.727
+      ],
+      "mesh_path": "meshes/part_05.stl",
+      "bytes": 85684
+    },
+    {
+      "index": 6,
+      "name": "°˽Ȕǌ¨2",
+      "solids": 1,
+      "bounds_mm": [
+        79.874,
+        -110.559,
+        5.168,
+        82.126,
+        0.559,
+        116.286
+      ],
+      "mesh_path": "meshes/part_06.stl",
+      "bytes": 54084
+    },
+    {
+      "index": 7,
+      "name": "金属主舵盘",
+      "solids": 1,
+      "bounds_mm": [
+        63.5,
+        -65.0,
+        50.727,
+        68.0,
+        -45.0,
+        70.727
+      ],
+      "mesh_path": "meshes/part_07.stl",
+      "bytes": 93284
+    },
+    {
+      "index": 8,
+      "name": "խU֧¼",
+      "solids": 1,
+      "bounds_mm": [
+        82.0,
+        -76.75,
+        50.727,
+        100.5,
+        -33.25,
+        70.727
+      ],
+      "mesh_path": "meshes/part_08.stl",
+      "bytes": 213284
+    },
+    {
+      "index": 9,
+      "name": "½񋴶漺خСµ¥Ԫ",
+      "solids": 3,
+      "bounds_mm": [
+        87.882,
+        -81.778,
+        50.637,
+        128.528,
+        -29.722,
+        70.817
+      ],
+      "mesh_path": "meshes/part_09.stl",
+      "bytes": 793884
+    },
+    {
+      "index": 10,
+      "name": "˫U֧¼",
+      "solids": 1,
+      "bounds_mm": [
+        108.5,
+        -83.75,
+        50.727,
+        232.5,
+        -27.75,
+        70.727
+      ],
+      "mesh_path": "meshes/part_10.stl",
+      "bytes": 410284
+    },
+    {
+      "index": 11,
+      "name": "½񋴶漺خСµ¥Ԫ",
+      "solids": 3,
+      "bounds_mm": [
+        212.498,
+        -81.778,
+        50.699,
+        253.028,
+        -29.722,
+        70.755
+      ],
+      "mesh_path": "meshes/part_11.stl",
+      "bytes": 793884
+    },
+    {
+      "index": 12,
+      "name": "¶˃֧¼",
+      "solids": 1,
+      "bounds_mm": [
+        240.5,
+        -77.25,
+        50.727,
+        278.5,
+        -32.75,
+        72.727
+      ],
+      "mesh_path": "meshes/part_12.stl",
+      "bytes": 246484
+    },
+    {
+      "index": 13,
+      "name": "½񋴶漺خСµ¥Ԫ",
+      "solids": 3,
+      "bounds_mm": [
+        265.972,
+        -81.778,
+        50.699,
+        306.502,
+        -29.722,
+        70.755
+      ],
+      "mesh_path": "meshes/part_13.stl",
+      "bytes": 793884
+    },
+    {
+      "index": 14,
+      "name": "͹U֧¼",
+      "solids": 1,
+      "bounds_mm": [
+        286.5,
+        -83.75,
+        29.727,
+        360.5,
+        -27.75,
+        70.727
+      ],
+      "mesh_path": "meshes/part_14.stl",
+      "bytes": 265684
+    },
+    {
+      "index": 15,
+      "name": "½񋴶漺خСµ¥Ԫ",
+      "solids": 3,
+      "bounds_mm": [
+        312.972,
+        -65.778,
+        29.199,
+        365.028,
+        -45.722,
+        69.729
+      ],
+      "mesh_path": "meshes/part_15.stl",
+      "bytes": 793884
+    },
+    {
+      "index": 16,
+      "name": "ºϽ𼻐µצ.STEP",
+      "solids": 42,
+      "bounds_mm": [
+        364.999,
+        -95.611,
+        48.726,
+        463.979,
+        -15.889,
+        71.728
+      ],
+      "mesh_path": "meshes/part_16.stl",
+      "bytes": 2042484
+    },
+    {
+      "index": 17,
+      "name": "µ¥ס؜П¶漺",
+      "solids": 1,
+      "bounds_mm": [
+        379.875,
+        -79.25,
+        56.227,
+        400.125,
+        -25.25,
+        101.727
+      ],
+      "mesh_path": "meshes/part_17.stl",
+      "bytes": 482284
+    },
+    {
+      "index": 18,
+      "name": "µ¥ס؜П¶漺",
+      "solids": 1,
+      "bounds_mm": [
+        35.98,
+        -65.02,
+        23.707,
+        81.52,
+        -44.98,
+        77.747
+      ],
+      "mesh_path": "meshes/part_18.stl",
+      "bytes": 482284
+    },
+    {
+      "index": 19,
+      "name": "M4X40˫ͨͭ׹",
+      "solids": 1,
+      "bounds_mm": [
+        26.0,
+        -93.381,
+        22.422,
+        66.0,
+        -86.619,
+        29.032
+      ],
+      "mesh_path": "meshes/part_19.stl",
+      "bytes": 9684
+    },
+    {
+      "index": 20,
+      "name": "M4X40˫ͨͭ׹",
+      "solids": 1,
+      "bounds_mm": [
+        25.996,
+        -23.385,
+        92.417,
+        66.004,
+        -16.615,
+        99.037
+      ],
+      "mesh_path": "meshes/part_20.stl",
+      "bytes": 9684
+    },
+    {
+      "index": 21,
+      "name": "M4X40˫ͨͭ׹",
+      "solids": 1,
+      "bounds_mm": [
+        25.996,
+        -23.385,
+        22.417,
+        66.004,
+        -16.615,
+        29.037
+      ],
+      "mesh_path": "meshes/part_21.stl",
+      "bytes": 9684
+    },
+    {
+      "index": 22,
+      "name": "M4X40˫ͨͭ׹",
+      "solids": 1,
+      "bounds_mm": [
+        25.996,
+        -93.385,
+        92.417,
+        66.004,
+        -86.615,
+        99.037
+      ],
+      "mesh_path": "meshes/part_22.stl",
+      "bytes": 9684
+    },
+    {
+      "index": 23,
+      "name": "Jibot´󶗰",
+      "solids": 1,
+      "bounds_mm": [
+        24.0,
+        -140.0,
+        -24.273,
+        26.0,
+        30.0,
+        235.727
+      ],
+      "mesh_path": "meshes/part_23.stl",
+      "bytes": 348684
+    }
+  ]
+}
